@@ -14,7 +14,31 @@ https://mogan.app/zh/guide/Install.html
 在苹果笔记本上安装dmg格式的安装包，只需要双击dmg格式的安装包。
 
 双击之后弹出如下界面，此时将此界面关闭即可：
+
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/9c01f645-35ea-441d-9d8c-0f35a8479d04">
+
+打开macOS系统的文件浏览器访达，在左侧可以找到刚刚挂载的dmg映像（dmg格式相当于过去的光盘）：
+
+<img width="435" alt="image" src="https://github.com/user-attachments/assets/0bc986b7-0ce1-45e6-bd41-27f618194309">
+
+将墨干拖动到左侧的应用程序就完成了墨干的安装。
+
+## 第四步：解决无法验证的开发者的问题
+成为macOS系统的**验证的开发者**需要固定向苹果公司支付一笔费用，由于墨干是免费的自由软件，我们并没有支付这一笔费用。所以用户需要如下操作解决问题：
+
+<img width="367" alt="image" src="https://github.com/user-attachments/assets/42d56879-403e-44f3-aebc-92ceabdd959c">
+
+在`系统设置->隐私与安全性`找到如下提示，点击仍要打开，就可以初次打开墨干
+<img width="702" alt="image" src="https://github.com/user-attachments/assets/d244e56d-79aa-496e-9163-e6e9359b10fc">
+
+<img width="259" alt="image" src="https://github.com/user-attachments/assets/42854444-314e-4671-9e88-28e4ee0b941c">
+
+
+再次打开墨干的时候，就不会出现安全性的提示了。
+
+
+
+
 
 
 
