@@ -24,7 +24,7 @@ https://mogan.app/zh/guide/Install.html
 将墨干拖动到左侧的应用程序就完成了墨干的安装。
 
 ## 第四步：解决无法验证的开发者的问题
-成为macOS系统的**验证的开发者**需要固定向苹果公司支付一笔费用，由于墨干是免费的自由软件，我们并没有支付这一笔费用。所以用户需要如下操作解决问题：
+成为macOS系统的**验证的开发者**需要固定向苹果公司支付一笔费用，由于墨干是免费的自由软件，我们并没有支付这一笔费用。所以用户需要解决如下问题：
 
 <img width="367" alt="image" src="https://github.com/user-attachments/assets/42d56879-403e-44f3-aebc-92ceabdd959c">
 
@@ -35,6 +35,17 @@ https://mogan.app/zh/guide/Install.html
 
 
 再次打开墨干的时候，就不会出现安全性的提示了。
+
+## 墨干的安全性
+墨干的代码是开源的，构建是在Github Action中完成的，也就是说整个开发和安装包的制作都是公开透明的。这是墨干安全性的一重保障。
+
+在下载墨干之后，用户可以使用shasum命令校验所下载的安装包是否和墨干官网提供的一致
+```
+~> shasum -a 256 ~/Downloads/MoganResearch-v1.2.9-arm.dmg
+bc3794c246549d67a6ee0d07b6f4c95a3685c7b6647e842a82876f31d66dd2ca  /Users/da/Downloads/MoganResearch-v1.2.9-arm.dmg
+```
+在墨干的安装页面，已经提供了sha256sum的校验码：
+https://mogan.app/zh/guide/Install.html
 
 
 
